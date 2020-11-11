@@ -9,9 +9,9 @@ Realized by Sleepy068 (Oncology) and MacNaab (OBGYN).
 Contributed by Butch (RCDI and BE), James (ENT), Sleepy068 (Oncology) and MacNaab (OBGYN).
 
 Mods that are using CRP:
-Ear, Nose and Throat Department
-OBGYN Department
-Oncology Department
-Urology Department
-Plastic Surgery Department
+Ear, Nose and Throat Department,
+OBGYN Department,
+Oncology Department,
+Urology Department,
+Plastic Surgery Department,
 More Diagnostics
