@@ -16,11 +16,14 @@ Author: MacNaab
 </thead>
 <tbody>
 <tr>
-<td>Diagnostique 1</td>
-<td>&nbsp;Main SYM</td>
-<td>- SYM 1<br />- SYM 2</td>
-<td>- EXM1<br />- EXM2</td>
-<td>- TRT 1<br />- TRT 2</td>
+<td>Ectopic pregnancy</td>
+<td>Ectopic bag</td>
+<td>
+Abdominal guarding<br>Anemia<br>Anti-erythrocyte alloimmunization<br>Anxiety<br>Breast Pain<br>Dyspnea<br>Hemoperitoneum<br>Hypotension<br>Late period<br>Metrorrhagia<br>Pale skin<br>Pelvic pain<br>Pregnancy<br>Tachycardia
+</td>
+<td>Pelvic Sonography<br>Fast<br>MRI
+</td>
+<td>Salpingotomy</td>
 </tr>
 <tr>
 <td>Diagnostique 2</td>
