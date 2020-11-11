@@ -7,3 +7,5 @@ What Does This Mod Add?
 - New objects (Decorations and Furniture)
 
 The mod also adds many new and relevant forms of treatment, examinations and symptoms, complete with custom icons and descriptions.
+
+By Sleepy068
