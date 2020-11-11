@@ -1,7 +1,7 @@
 # OBGYN
 This mod allows the introduction of a new female only department. This adds many elements such as new diagnoses, symptoms, examinations or treatments but also decorative elements.  
 The symptomatology and therapy is based on the recommendations of the CNGOF (National College of French Gynecologists and Obstetricians) and the HAS (High Authority for Health from France).  
-Autor: MacNaab
+Author: MacNaab
 
 <table>
 <thead>
