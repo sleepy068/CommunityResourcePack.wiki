@@ -1,6 +1,6 @@
 ![CRP logo](https://steamuserimages-a.akamaihd.net/ugc/794261620533693839/841662E72A933007FCB15CC9BCBA3A35DC9294AF/)
 
-# Sommaire
+# Summary
 - [Home](https://github.com/sleepy068/CommunityResourcePack/wiki/Community-Resource-Pack)
 - [Mods](https://github.com/sleepy068/CommunityResourcePack/wiki/Community-Resource-Pack#mods-that-are-using-crp)
   * [Ear, Nose and Throat Department](https://github.com/sleepy068/CommunityResourcePack/wiki/Ear,-Nose-and-Throat-Department)
