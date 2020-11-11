@@ -5,3 +5,5 @@ What Does This Mod Add?
 - 16 New Diagnosis (9 Cosmetic, 6 Reconstructive and 1 Trauma)
 
 The mod also adds many new and relevant forms of treatment, examinations and complications that arise from certain surgeries, complete with custom icons and descriptions.
+
+By Sleepy068
