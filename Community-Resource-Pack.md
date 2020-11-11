@@ -6,6 +6,7 @@ If you are a modder don't hesitate to contact us to join this project !
 Modders are obviously allowed to use it.
 
 Realized by Sleepy068 (Oncology) and MacNaab (OBGYN).
+
 Contributed by Butch (RCDI and BE), James (ENT), Sleepy068 (Oncology) and MacNaab (OBGYN).
 
 Mods that are using CRP:
