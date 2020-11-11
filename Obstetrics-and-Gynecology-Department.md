@@ -3,6 +3,7 @@ This mod allows the introduction of a new female only department. This adds many
 The symptomatology and therapy is based on the recommendations of the CNGOF (National College of French Gynecologists and Obstetricians) and the HAS (High Authority for Health from France).  
 Author: MacNaab
 
+## DIA
 <table>
 <thead>
 <tr>
