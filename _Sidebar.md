@@ -15,5 +15,5 @@
   * [SYM]()
   * [EXM]()
   * [TRT]()
-- [How to]()
-  * [Switch to CRP]()
+- [How to](https://github.com/sleepy068/CommunityResourcePack/wiki/How-to)
+  * [Switch to CRP](https://github.com/sleepy068/CommunityResourcePack/wiki/How-to#switch-to-crp)
