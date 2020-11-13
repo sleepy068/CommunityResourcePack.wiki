@@ -9,5 +9,12 @@
   + [Icons](https://projecthospital.forumotion.com/t2069-modding-tutorial-medical-database-custom-icons)
 - [Use Harmony to patch game's dll](https://projecthospital.forumotion.com/t2448-modding-tutorial-use-harmony-to-patch-game-s-dll)
 
+## Activate debug tools (steam)
+1. In your Steam library, right click on PH, "Properties", "set launch options...", write `-debugtools`
+![debugtools launch](https://cdn.discordapp.com/attachments/705015221043068931/776386855402340362/debugtools-launch.png)  
+2. A button will appear in top right corner of your main menu's options  
+![Main menu](https://cdn.discordapp.com/attachments/705015221043068931/776386971546812426/unknown.png)  
+3. In game  
+![In game](https://cdn.discordapp.com/attachments/705015221043068931/776387151343517716/unknown.png)
 ## Use CRP
 ## Switch to CRP
